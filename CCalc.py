@@ -6,21 +6,28 @@ if operation == "^^":
 else:
     no1=float(input("What is the first number? "))
     no2=float(input("What is the second number? "))
-if operation == "+" or "-":
+if operation in ("+","-"):
     print("It's simple math you can do this in your head too")
     if operation == "+":
-        print(f"{no1} plus {no2} equals {no1+no2} ")
+         print(f"{no1} plus {no2} equals {no1+no2} ")
     else:
-        plusminus=str(input("Do you want the final results of your equation to be positive? (y/n) "))
-        if plusminus == "y" and no1>no2:
-            print(f"{no1} minus {no2} is {no1-no2} ")
-        elif plusminus == "y" and no1<no2:
+         plusminus=str(input("Do you want the final results of your equation to be positive? (y/n) "))
+         if plusminus == "y" and no1>no2:
+             print(f"{no1} minus {no2} is {no1-no2} ")
+         elif plusminus == "y" and no1<no2:
+              no1,no2=no2,no1
+              print(f"{no1} minus {no2} is {no1-no2} ")
+         elif plusminus == "n" and no1>no2 :
             no1,no2=no2,no1
             print(f"{no1} minus {no2} is {no1-no2} ")
-        elif plusminus == "n" and no1>no2 :
-            no1,no2=no2,no1
-            print(f"{no1} minus {no2} is {no1-no2} ")
-        elif plusminus == "n" and no1<no2 :
+         elif plusminus == "n" and no1<no2 :
             print(f"{no1} minus {no2} is {no1-no2}")
-        elif no1 == no2 :
-            print("Answer is 0")
+         else:
+             print("Answer is 0")
+elif operation == "*":
+     print(f"{no1} times {no2} equals {no1*no2}")
+else:
+    if no1 or no2 != 0 :
+          print=("You can't divied with zero")
+    else:
+         print(f"{no1} divided by {no2} is {no1/no2}")
