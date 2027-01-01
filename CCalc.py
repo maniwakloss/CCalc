@@ -29,6 +29,6 @@ elif operation == "*":
      print(f"{no1} times {no2} equals {no1*no2}")
 else:
     if no4 == no1 or no2 :   #if i add no1 and no2 together and the number that i get is equal with no1 or no2 that means one of them is 0
-        print("You can't divied with zero")
+        print("You can't divide with zero")
     else:
-        print(f"{no1} divieded with {no2} equals {no1/no2}")
+        print(f"{no1} divided with {no2} equals {no1/no2}")
