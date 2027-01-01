@@ -6,6 +6,7 @@ if operation == "^^":
 else:
     no1=float(input("What is the first number? "))
     no2=float(input("What is the second number? "))
+    no4=float(no1+no2)
 if operation in ("+","-"):
     print("It's simple math you can do this in your head too")
     if operation == "+":
@@ -27,7 +28,7 @@ if operation in ("+","-"):
 elif operation == "*":
      print(f"{no1} times {no2} equals {no1*no2}")
 else:
-    if no1 or no2 != 0 :
-          print=("You can't divied with zero")
+    if no4 == no1 or no2 :   #if i add no1 and no2 together and the number that i get is equal with no1 or no2 that means one of them is 0
+        print("You can't divied with zero")
     else:
-         print(f"{no1} divided by {no2} is {no1/no2}")
+        print(f"{no1} divieded with {no2} equals {no1/no2}")
